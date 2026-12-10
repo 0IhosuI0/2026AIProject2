@@ -1,0 +1,16 @@
+# 모델 체크포인트, 강의자료 PDF 및 대용량 바이너리 파일
+checkpoints/
+*.pth
+*.mp4
+*.pdf
+
+# macOS 및 에이전트 메타 파일
+.DS_Store
+.agents/
+
+# Python / Jupyter 캐시 및 가상환경
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/

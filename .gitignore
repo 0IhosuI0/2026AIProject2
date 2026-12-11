@@ -1,6 +1,7 @@
 # 모델 체크포인트, 강의자료 PDF 및 대용량 바이너리 파일
 checkpoints/
 *.pth
+!random_maze_v5_best.pth
 *.mp4
 *.pdf
 
